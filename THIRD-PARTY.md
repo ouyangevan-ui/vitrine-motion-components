@@ -40,7 +40,11 @@ Components don't need these fonts: without them they use system fonts.
 
 ## Images
 
-All pictures are drawn in code (inline SVG shapes and gradients written for these components). There are no photos, no stock images and no AI-generated images.
+No stock photos and no third-party pictures.
+
+- **Drawn in code:** most demo pictures are inline SVG written for these components.
+- **3D renders by the Vitrine team:** product, interior and character pictures in `components/*/media/` (coffee bags, perfume bottles, a desk lamp, a watch, phone booths, a submarine, a deep-sea fish, a star character) were modelled and rendered by us with Blender and three.js, then compressed to WebP. They are covered by this repo's MIT License. The brands shown on them (Pogo, Silt & Steam, Tide 38) are made up for the demos.
+- **AI-generated:** one illustration, `components/title-capsule-grows-fullbleed/media/tarnAI.webp` (a lake landscape), was made with an image model. It shows no real place and is marked in the README. Replace it before using the component for a real business.
 
 ## Build tool (development only)
 

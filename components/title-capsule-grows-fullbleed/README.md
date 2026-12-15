@@ -23,7 +23,7 @@ Or as an ES module: `import { mount, defaults } from './src/index.js'`.
 - Layout and motion: [`src/effect.js`](src/effect.js).
 - Shared shell (custom element, reduced motion, clean-up): [`src/runtime/`](src/runtime/).
 
-Pictures are drawn in code (SVG). No photos, no AI-generated images. MIT License.
+**The demo picture is AI-generated** (an illustration we made with an image model; no real place). Replace it with your own. MIT License.
 
 ---
 

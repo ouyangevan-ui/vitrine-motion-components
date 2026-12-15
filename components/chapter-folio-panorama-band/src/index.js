@@ -7,34 +7,34 @@ import { setup } from './effect.js';
 export const defaults = {
   "index": [
     {
-      "label": "Arrival",
+      "label": "Booths",
       "href": ""
     },
     {
-      "label": "Rooms",
+      "label": "Materials",
       "href": ""
     },
     {
-      "label": "Garden",
+      "label": "Light",
       "href": ""
     },
     {
-      "label": "Table",
+      "label": "Desk",
       "href": ""
     },
     {
-      "label": "Nearby",
+      "label": "Delivery",
       "href": ""
     }
   ],
   "chapter": {
     "no": "",
-    "name": "The rooms"
+    "name": "The booths"
   },
-  "leadIn": "Sample chapter —",
+  "leadIn": "Chapter two —",
   "line": "Everything you need,",
   "lineItalic": "nothing you don't.",
-  "lede": "Sample text. A short paragraph that opens this part of the page: what the reader is about to see, and why it matters here.",
+  "lede": "Each booth arrives flat, goes up in an afternoon and moves with you when the office does.",
   "link": {
     "label": "Go to this part",
     "href": "#"
@@ -51,7 +51,7 @@ export const defaults = {
   },
   "photo": {
     "type": "image",
-    "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%222800%22%20height%3D%221200%22%20viewBox%3D%220%200%202800%201200%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23d9d27a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%235f7a2b%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%222800%22%20height%3D%221200%22%20fill%3D%22url(%23g)%22%2F%3E%3Ccircle%20cx%3D%221540.0000000000002%22%20cy%3D%22432%22%20r%3D%22192%22%20fill%3D%22%23d9d27a%22%20opacity%3D%22.9%22%2F%3E%3Cpath%20d%3D%22M0%20792%20C%20616%20624%2C%201176%20696%2C%201680%20768%20S%202464%20648%2C%202800%20720%20L%202800%201200%20L%200%201200%20Z%22%20fill%3D%22%231c2312%22%20opacity%3D%22.55%22%2F%3E%3Cpath%20d%3D%22M0%20960%20C%20840%20840%2C%201680%201080%2C%202800%20912%20L%202800%201200%20L%200%201200%20Z%22%20fill%3D%22%231c2312%22%2F%3E%3Cpath%20d%3D%22M%201400%201200%20C%201456%201104%2C%201624%201032%2C%201736%20983.9999999999999%22%20stroke%3D%22%23d9d27a%22%20stroke-width%3D%2230%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20opacity%3D%22.8%22%2F%3E%3Crect%20width%3D%222800%22%20height%3D%221200%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+    "src": "media/space4.webp",
     "alt": "",
     "fitMode": "cover"
   },

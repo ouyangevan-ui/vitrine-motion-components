@@ -9,13 +9,13 @@ export const defaults = {
   },
   "cards": [
     {
-      "name": "Off-hours Tee",
-      "price": "$36",
-      "type": "Apparel",
+      "name": "Day Trip, light roast",
+      "price": "$18",
+      "type": "Coffee",
       "link": "#",
       "media": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f2b84b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e0603a%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%232a2e36%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%232a2e36%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23f2b84b%22%20stroke%3D%22%232a2e36%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23f2b84b%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/pogo0.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -23,7 +23,7 @@ export const defaults = {
       },
       "alt": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23c5d3cc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234f7d6b%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%2314161a%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%2314161a%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23c5d3cc%22%20stroke%3D%22%2314161a%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23c5d3cc%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/bag0.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -31,13 +31,13 @@ export const defaults = {
       }
     },
     {
-      "name": "Field Cap",
-      "price": "$25",
-      "type": "Accessories",
+      "name": "Sidecar, medium roast",
+      "price": "$18",
+      "type": "Coffee",
       "link": "#",
       "media": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ece9e1%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23b9a37a%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%233b3a36%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%233b3a36%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23ece9e1%22%20stroke%3D%22%233b3a36%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23ece9e1%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/pogo1.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -45,7 +45,7 @@ export const defaults = {
       },
       "alt": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%239fb7e8%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233d4f9e%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%23111317%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%23111317%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%239fb7e8%22%20stroke%3D%22%23111317%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%239fb7e8%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/bag1.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -53,13 +53,13 @@ export const defaults = {
       }
     },
     {
-      "name": "Heavy Crew",
-      "price": "$58",
-      "type": "Apparel",
+      "name": "Night Bus, dark roast",
+      "price": "$19",
+      "type": "Coffee",
       "link": "#",
       "media": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f0c3b0%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c4573f%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%232b1c17%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%232b1c17%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23f0c3b0%22%20stroke%3D%22%232b1c17%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23f0c3b0%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/pogo2.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -67,7 +67,7 @@ export const defaults = {
       },
       "alt": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23d9d27a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%235f7a2b%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%231c2312%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%231c2312%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23d9d27a%22%20stroke%3D%22%231c2312%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23d9d27a%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/bag2.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -75,13 +75,13 @@ export const defaults = {
       }
     },
     {
-      "name": "Roll-top Pack",
-      "price": "$84",
-      "type": "Bags",
+      "name": "Dune eau de parfum",
+      "price": "$64",
+      "type": "Fragrance",
       "link": "#",
       "media": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f2b84b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e0603a%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%232a2e36%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%232a2e36%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23f2b84b%22%20stroke%3D%22%232a2e36%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23f2b84b%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/scent00.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -89,7 +89,7 @@ export const defaults = {
       },
       "alt": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23c5d3cc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234f7d6b%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%2314161a%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%2314161a%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23c5d3cc%22%20stroke%3D%22%2314161a%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23c5d3cc%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/scent01.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -97,13 +97,13 @@ export const defaults = {
       }
     },
     {
-      "name": "Market Tote",
-      "price": "$22",
-      "type": "Bags",
+      "name": "Fern eau de parfum",
+      "price": "$64",
+      "type": "Fragrance",
       "link": "#",
       "media": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ece9e1%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23b9a37a%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%233b3a36%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%233b3a36%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23ece9e1%22%20stroke%3D%22%233b3a36%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23ece9e1%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/scent10.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -111,7 +111,7 @@ export const defaults = {
       },
       "alt": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%239fb7e8%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233d4f9e%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%23111317%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%23111317%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%239fb7e8%22%20stroke%3D%22%23111317%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%239fb7e8%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/scent11.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -119,13 +119,13 @@ export const defaults = {
       }
     },
     {
-      "name": "Knit Beanie",
-      "price": "$20",
-      "type": "Accessories",
+      "name": "Ember eau de parfum",
+      "price": "$64",
+      "type": "Fragrance",
       "link": "#",
       "media": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f0c3b0%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23c4573f%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%232b1c17%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%232b1c17%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23f0c3b0%22%20stroke%3D%22%232b1c17%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23f0c3b0%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/scent20.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -133,7 +133,7 @@ export const defaults = {
       },
       "alt": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23d9d27a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%235f7a2b%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%231c2312%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%231c2312%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23d9d27a%22%20stroke%3D%22%231c2312%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23d9d27a%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/scent21.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -141,35 +141,13 @@ export const defaults = {
       }
     },
     {
-      "name": "Silver Weekender",
-      "price": "$96",
-      "type": "Bags",
-      "link": "#",
-      "media": {
-        "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f2b84b%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e0603a%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%232a2e36%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%232a2e36%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23f2b84b%22%20stroke%3D%22%232a2e36%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23f2b84b%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
-        "fitMode": "cover",
-        "focalX": 50,
-        "focalY": 50,
-        "alt": ""
-      },
-      "alt": {
-        "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23c5d3cc%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%234f7d6b%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%2314161a%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%2314161a%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23c5d3cc%22%20stroke%3D%22%2314161a%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23c5d3cc%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
-        "fitMode": "cover",
-        "focalX": 50,
-        "focalY": 50,
-        "alt": ""
-      }
-    },
-    {
-      "name": "Work Jacket",
+      "name": "Arc desk lamp",
       "price": "$120",
-      "type": "Apparel",
+      "type": "Lighting",
       "link": "#",
       "media": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23ece9e1%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23b9a37a%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%233b3a36%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%233b3a36%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%23ece9e1%22%20stroke%3D%22%233b3a36%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%23ece9e1%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/lampA.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,
@@ -177,7 +155,29 @@ export const defaults = {
       },
       "alt": {
         "type": "image",
-        "src": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%221200%22%20height%3D%221500%22%20viewBox%3D%220%200%201200%201500%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%239fb7e8%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%233d4f9e%22%2F%3E%3C%2FlinearGradient%3E%3CradialGradient%20id%3D%22s%22%20cx%3D%22.3%22%20cy%3D%22.25%22%20r%3D%22.9%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3C%2FradialGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23g)%22%2F%3E%3Crect%20y%3D%221050%22%20width%3D%221200%22%20height%3D%22450%22%20fill%3D%22%23111317%22%20opacity%3D%22.35%22%2F%3E%3Cpath%20d%3D%22M%20408%20450%20L%20600%20450%20C%20624%20600%2C%20768%20690%2C%20744%20900%20C%20720%201050%2C%20624%201110%2C%20504%201110%20C%20384%201110%2C%20288%201050%2C%20264%20900%20C%20240%20690%2C%20384%20600%2C%20408%20450%20Z%22%20fill%3D%22%23111317%22%2F%3E%3Cpath%20d%3D%22M%20720%20960%20L%201008%20960%20C%20996%201080%2C%20936%201125%2C%20864%201125%20C%20792%201125%2C%20732%201080%2C%20720%20960%20Z%22%20fill%3D%22%239fb7e8%22%20stroke%3D%22%23111317%22%20stroke-width%3D%2212%22%2F%3E%3Ccircle%20cx%3D%22936%22%20cy%3D%22360%22%20r%3D%22120%22%20fill%3D%22%239fb7e8%22%20opacity%3D%22.7%22%2F%3E%3Crect%20width%3D%221200%22%20height%3D%221500%22%20fill%3D%22url(%23s)%22%2F%3E%3C%2Fsvg%3E",
+        "src": "media/lampB.webp",
+        "fitMode": "cover",
+        "focalX": 50,
+        "focalY": 50,
+        "alt": ""
+      }
+    },
+    {
+      "name": "Tide 38 watch",
+      "price": "$340",
+      "type": "Watches",
+      "link": "#",
+      "media": {
+        "type": "image",
+        "src": "media/watchA.webp",
+        "fitMode": "cover",
+        "focalX": 50,
+        "focalY": 50,
+        "alt": ""
+      },
+      "alt": {
+        "type": "image",
+        "src": "media/watchD.webp",
         "fitMode": "cover",
         "focalX": 50,
         "focalY": 50,

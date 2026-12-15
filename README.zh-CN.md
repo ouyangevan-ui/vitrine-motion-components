@@ -11,7 +11,7 @@
 - 每个组件是一个自带 Shadow DOM 的自定义元素，样式不会和你的页面互相影响。
 - 遵守系统的“减少动态”设置：所有内容直接摆在最终位置，不动。
 - 从 390 像素宽的手机到宽屏都能用。
-- 图都是代码画的（内联 SVG 图形和渐变）。仓库里**没有照片，也没有 AI 生成的图片**。给照片用的组件，演示里放的是这些代码插画；换成你自己的图，在 `config` 里传 `{ type: 'image', src, alt }`。
+- 不用图库照片。演示图要么是代码画的（内联 SVG），要么是我们自己用 Blender 和 three.js 做的三维渲染（商品、隔音舱、手表、咖啡袋）。**有一张演示图是 AI 生成的**，已标注：`title-capsule-grows-fullbleed` 里的风景插画。换成你自己的图，在 `config` 里传 `{ type: 'image', src, alt }`。
 - 演示用的字体都是开源字体（SIL Open Font License 1.1），见 [THIRD-PARTY.md](THIRD-PARTY.md)。
 
 ## 怎么用
@@ -540,7 +540,7 @@
 
 <img src="screenshots/stacked-notes-ticker.jpg" alt="角落消息流" width="720">
 
-**[胶囊长成大图](components/title-capsule-grows-fullbleed/)** · `title-capsule-grows-fullbleed`  
+**[胶囊长成大图](components/title-capsule-grows-fullbleed/)** · `title-capsule-grows-fullbleed` · *演示图为 AI 生成*  
 标题里夹着的胶囊小图随滚动长大，铺满整屏。
 
 <img src="screenshots/title-capsule-grows-fullbleed.jpg" alt="胶囊长成大图" width="720">

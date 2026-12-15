@@ -23,7 +23,7 @@ Or as an ES module: `import { mount, defaults } from './src/index.js'`.
 - Layout and motion: [`src/effect.js`](src/effect.js).
 - Shared shell (custom element, reduced motion, clean-up): [`src/runtime/`](src/runtime/).
 
-Pictures are drawn in code (SVG). No photos, no AI-generated images. MIT License.
+Demo pictures are 3D renders made by the Vitrine team (Blender / three.js), in `media/`; other pictures are drawn in code. No stock photos, no AI-generated images. MIT License.
 
 ---
 

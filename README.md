@@ -11,7 +11,7 @@ Open any `components/<name>/index.html` straight from your disk to see it workin
 - Every component is a custom element with its own Shadow DOM, so its styles don't leak into your page and yours don't leak in.
 - Respects `prefers-reduced-motion`: everything is shown in place, without movement.
 - Works from 390 px phones to wide desktops.
-- Pictures are drawn in code (inline SVG shapes and gradients). There are **no photos and no AI-generated images** in this repo. Components made for photos show these drawings in the demo; pass your own images in `config` (`{ type: 'image', src, alt }`).
+- No stock photos. Demo pictures are either drawn in code (inline SVG) or 3D renders we made ourselves in Blender and three.js (products, booths, a watch, coffee bags). **One demo picture is AI-generated** and is marked: the landscape in `title-capsule-grows-fullbleed`. Pass your own images in `config` (`{ type: 'image', src, alt }`).
 - Fonts in the demos are open-source (SIL Open Font License 1.1). See [THIRD-PARTY.md](THIRD-PARTY.md).
 
 ## Use one
@@ -540,7 +540,7 @@ A stack of small notes in the corner of a picture; new ones slide in and older o
 
 <img src="screenshots/stacked-notes-ticker.jpg" alt="Stacked notes ticker" width="720">
 
-**[Title capsule grows fullbleed](components/title-capsule-grows-fullbleed/)** · `title-capsule-grows-fullbleed`  
+**[Title capsule grows fullbleed](components/title-capsule-grows-fullbleed/)** · `title-capsule-grows-fullbleed` · *demo picture: AI-generated*  
 A small picture capsule inside a heading that grows until it fills the screen.
 
 <img src="screenshots/title-capsule-grows-fullbleed.jpg" alt="Title capsule grows fullbleed" width="720">
