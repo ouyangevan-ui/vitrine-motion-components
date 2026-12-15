@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sliced band heading assembly · Vitrine open components</title>
+<link rel="stylesheet" href="../../fonts/guesthouse.css">
+<style>
+  html, body { margin: 0; background: #ecebe7; color: #24262b; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .demo-gap { min-height: 70vh; display: grid; place-items: center; text-align: center; padding: 24px; box-sizing: border-box; }
+  .demo-gap p { margin: 0; font-size: 14px; line-height: 1.7; opacity: .7; max-width: 34em; }
+  .demo-gap b { display: block; font-size: 20px; opacity: 1; margin-bottom: 4px; }
+  #demo { --font-family: var(--site-font-display); }
+</style>
+</head>
+<body>
+<div class="demo-gap"><p><b>Sliced band heading assembly</b>Scroll down to see it come in.</p></div>
+<div id="demo"></div>
+<div class="demo-gap"><p>End of the component. Scroll back up to see it again.</p></div>
+<script src="component.js"></script>
+<script>
+  // SlicedBandHeadingAssembly.mount(container, { config, reducedMotion, onSubmit })
+  SlicedBandHeadingAssembly.mount(document.getElementById('demo'));
+</script>
+</body>
+</html>

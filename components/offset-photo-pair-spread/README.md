@@ -1,0 +1,32 @@
+# Offset photo pair spread
+
+A magazine-style spread: one bleeding landscape picture, one framed portrait, and a short headline.
+
+![Offset photo pair spread](../../screenshots/offset-photo-pair-spread.jpg)
+
+Open `index.html` in a browser to see it. It works offline, straight from disk.
+
+## Use
+
+```html
+<link rel="stylesheet" href="../../fonts/guesthouse.css"> <!-- optional demo fonts -->
+<div id="section"></div>
+<script src="component.js"></script>
+<script>
+  OffsetPhotoPairSpread.mount(document.getElementById('section'), { config: { /* your text, links, style.* colours, motion.* settings */ } });
+</script>
+```
+
+Or as an ES module: `import { mount, defaults } from './src/index.js'`.
+
+- Default content and every setting: top of [`src/index.js`](src/index.js).
+- Layout and motion: [`src/effect.js`](src/effect.js).
+- Shared shell (custom element, reduced motion, clean-up): [`src/runtime/`](src/runtime/).
+
+Pictures are drawn in code (SVG). No photos, no AI-generated images. MIT License.
+
+---
+
+杂志跨页：一张出血横图、一张带白边的竖图，配一句大字。 双击 `index.html` 即可离线查看。用法同上，默认内容和全部设置在 `src/index.js` 开头。
+
+Want whole websites with this kind of motion? Try [Vitrine](https://buildvitrine.com).
